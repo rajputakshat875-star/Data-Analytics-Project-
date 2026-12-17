@@ -9,7 +9,7 @@ import hashlib
 
 
 st.set_page_config(
-    page_title="Smart Data Analytics Studio",
+    page_title="Data Analytics Studio",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded"
